@@ -1,0 +1,25 @@
+# --------------------------------
+# Experiment Run Settings
+# --------------------------------
+run_settings:
+  # Set to true to run hyperparameter tuning instead of training
+  tune: false 
+  # Format to export (e.g., 'onnx', 'torchscript'). Set to null to skip export.
+  export_format: 'onnx'
+
+# --------------------------------
+# Paths and Data
+# --------------------------------
+data: '/content/football-players-detection-19'
+
+# --------------------------------
+# Model Configuration
+# --------------------------------
+model: 'yolov11m.pt'
+imgsz: 640
+
+# --------------------------------
+# Training Parameters
+# --------------------------------
+epochs: 200
+batch: 16
